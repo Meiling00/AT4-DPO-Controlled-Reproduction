@@ -1,0 +1,3 @@
+max_steps,tool_calls,sources_read,stop_reason,cited_sources,result,search_performed,three_sources_read,brief_exists,claims_backed,one_page_proxy
+3,3,2,step_limit_or_insufficient_sources,0,FAIL,True,False,False,False,False
+6,5,3,brief_written,3,PASS,True,True,True,True,True

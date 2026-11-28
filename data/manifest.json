@@ -1,0 +1,24 @@
+{
+  "source": "Anthropic/hh-rlhf helpful-base",
+  "sha256": {
+    "train": "518a5bf288456fc9f3b7c980c54116fba0c52f274d3f4d344675d83e4058f6f4",
+    "test": "8be3fc1a13b27901631696f2be6f184c799f1baeaf145f53ac5db24960adc37b"
+  },
+  "sampling_seed": 73,
+  "max_sequence_tokens": 160,
+  "eligible_before_prompt_dedup": {
+    "train": 2476,
+    "test": 135
+  },
+  "counts": {
+    "train": 256,
+    "dev": 64,
+    "test": 96
+  },
+  "subset_sha256": {
+    "train": "b7a0aa9681568c1eb23fd8d0d969f5d85c8838e2c8538a23fd2e73cdea8ca963",
+    "dev": "829f624dfcfe5f5ffa7391069346d79b0b3798b0d2beb5edb66b67c558736273",
+    "test": "f41658aeac01e1487ee66f146ef04699ec5662f581a01b16e40ff214d9c75426"
+  },
+  "source_note": "Public human preference labels; benign topical subset; regex selection is not an exhaustive safety review."
+}

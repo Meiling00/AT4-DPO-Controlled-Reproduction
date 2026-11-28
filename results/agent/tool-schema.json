@@ -1,0 +1,11 @@
+{
+  "search": {
+    "query": "string; keyword matches against tags and titles"
+  },
+  "read": {
+    "id": "one source ID from search results; no arbitrary paths"
+  },
+  "write_brief": {
+    "description": "Write only final-brief.md using observed source records"
+  }
+}

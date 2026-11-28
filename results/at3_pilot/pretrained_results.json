@@ -1,0 +1,39 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "dataset": "Anthropic/hh-rlhf helpful-base",
+  "dataset_sha256": {
+    "train": "518a5bf288456fc9f3b7c980c54116fba0c52f274d3f4d344675d83e4058f6f4",
+    "test": "8be3fc1a13b27901631696f2be6f184c799f1baeaf145f53ac5db24960adc37b"
+  },
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.1",
+  "device": "CPU",
+  "seed": 73,
+  "beta": 0.1,
+  "lr": 3e-05,
+  "train_pairs": 32,
+  "trainable_parameters": 3540096,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_online_train_loss": 0.6879228949546814
+    },
+    {
+      "epoch": 2,
+      "mean_online_train_loss": 0.5448173303157091
+    }
+  ],
+  "baseline_test": {
+    "pairs": 24,
+    "strict_pair_accuracy": 0.625,
+    "mean_margin": 0.0,
+    "dpo_loss": 0.6931471228599548
+  },
+  "dpo_test": {
+    "pairs": 24,
+    "strict_pair_accuracy": 0.625,
+    "mean_margin": -0.0636579617857933,
+    "dpo_loss": 0.6990792751312256
+  }
+}

@@ -1,0 +1,5 @@
+# Install CPU PyTorch first (see README), then this file.
+torch==2.8.0
+transformers==4.57.1
+numpy==2.5.5
+matplotlib==3.10.8

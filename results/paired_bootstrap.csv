@@ -1,0 +1,7 @@
+metric,method,comparator,mean_delta,ci_low,ci_high,bootstrap_n,test_pairs,note
+strict,DPO_0.1,Base,-0.010416666666666666,-0.02777777777777778,0.0,4000,96,paired prompt resampling; fixed fitted seeds
+strict,DPO_0.1,SFT,0.006944444444444443,-0.020920138888888863,0.041666666666666664,4000,96,paired prompt resampling; fixed fitted seeds
+strict,SFT,Base,-0.017361111111111112,-0.052083333333333336,0.006944444444444444,4000,96,paired prompt resampling; fixed fitted seeds
+per_token,DPO_0.1,Base,0.08333333333333333,0.006944444444444441,0.16319444444444445,4000,96,paired prompt resampling; fixed fitted seeds
+per_token,DPO_0.1,SFT,0.06597222222222222,-0.013888888888888888,0.14236111111111113,4000,96,paired prompt resampling; fixed fitted seeds
+per_token,SFT,Base,0.01736111111111111,-0.034722222222222224,0.07291666666666667,4000,96,paired prompt resampling; fixed fitted seeds

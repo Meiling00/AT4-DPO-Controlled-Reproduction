@@ -1,0 +1,11 @@
+{
+  "status": "exploratory follow-up after the primary experiment; same held-out test, not independent confirmation",
+  "reference": "each seed's frozen three-epoch SFT adapter",
+  "stage2_epochs": 3,
+  "beta": 0.1,
+  "lr": 0.002,
+  "batch_pairs": 8,
+  "shuffle_seed_offset": 1000,
+  "identical_start_and_updates": true,
+  "fresh_optimizer_per_arm": true
+}

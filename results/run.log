@@ -1,0 +1,58 @@
+Extracting frozen model representations
+cache train: 8/256, 1.2s
+cache train: 72/256, 9.9s
+cache train: 136/256, 17.2s
+cache train: 200/256, 25.2s
+cache dev: 8/64, 32.3s
+cache test: 8/96, 40.3s
+cache test: 72/96, 47.8s
+{'method': 'SFT', 'seed': 73, 'epoch': 1, 'online_train_loss': 2.3662186041474342, 'dev_accuracy': 0.46875, 'dev_margin': 0.7132851481437683, 'dev_common_dpo_loss': 0.6718862652778625}
+{'method': 'SFT', 'seed': 73, 'epoch': 2, 'online_train_loss': 2.2907530181109905, 'dev_accuracy': 0.484375, 'dev_margin': 1.3898733854293823, 'dev_common_dpo_loss': 0.6570229530334473}
+{'method': 'SFT', 'seed': 73, 'epoch': 3, 'online_train_loss': 2.2569393552839756, 'dev_accuracy': 0.484375, 'dev_margin': 1.4662367105484009, 'dev_common_dpo_loss': 0.6603111624717712}
+{'method': 'DPO_0.1', 'seed': 73, 'epoch': 1, 'online_train_loss': 0.6909243855625391, 'dev_accuracy': 0.46875, 'dev_margin': 0.2862594723701477, 'dev_common_dpo_loss': 0.6796826124191284}
+{'method': 'DPO_0.1', 'seed': 73, 'epoch': 2, 'online_train_loss': 0.6137240724638104, 'dev_accuracy': 0.484375, 'dev_margin': 1.9077484607696533, 'dev_common_dpo_loss': 0.6327327489852905}
+{'method': 'DPO_0.1', 'seed': 73, 'epoch': 3, 'online_train_loss': 0.4868853399530053, 'dev_accuracy': 0.484375, 'dev_margin': 2.975968837738037, 'dev_common_dpo_loss': 0.6661216616630554}
+{'method': 'DPO_0.3', 'seed': 73, 'epoch': 1, 'online_train_loss': 0.6874611973762512, 'dev_accuracy': 0.46875, 'dev_margin': 0.26646125316619873, 'dev_common_dpo_loss': 0.6805580258369446}
+{'method': 'DPO_0.3', 'seed': 73, 'epoch': 2, 'online_train_loss': 0.5303825195878744, 'dev_accuracy': 0.46875, 'dev_margin': 1.107886791229248, 'dev_common_dpo_loss': 0.6503767371177673}
+{'method': 'DPO_0.3', 'seed': 73, 'epoch': 3, 'online_train_loss': 0.35096404794603586, 'dev_accuracy': 0.484375, 'dev_margin': 1.8392902612686157, 'dev_common_dpo_loss': 0.6445797681808472}
+{'method': 'DPO_0.5', 'seed': 73, 'epoch': 1, 'online_train_loss': 0.6852712854743004, 'dev_accuracy': 0.46875, 'dev_margin': 0.23197345435619354, 'dev_common_dpo_loss': 0.682120680809021}
+{'method': 'DPO_0.5', 'seed': 73, 'epoch': 2, 'online_train_loss': 0.4850472053512931, 'dev_accuracy': 0.46875, 'dev_margin': 0.7921335101127625, 'dev_common_dpo_loss': 0.660295307636261}
+{'method': 'DPO_0.5', 'seed': 73, 'epoch': 3, 'online_train_loss': 0.28975213947705925, 'dev_accuracy': 0.484375, 'dev_margin': 1.4272615909576416, 'dev_common_dpo_loss': 0.6470381617546082}
+{'method': 'SFT', 'seed': 101, 'epoch': 1, 'online_train_loss': 2.361911542713642, 'dev_accuracy': 0.453125, 'dev_margin': 0.8504895567893982, 'dev_common_dpo_loss': 0.6702393889427185}
+{'method': 'SFT', 'seed': 101, 'epoch': 2, 'online_train_loss': 2.290161080658436, 'dev_accuracy': 0.484375, 'dev_margin': 1.2541171312332153, 'dev_common_dpo_loss': 0.6586663722991943}
+{'method': 'SFT', 'seed': 101, 'epoch': 3, 'online_train_loss': 2.2559141479432583, 'dev_accuracy': 0.484375, 'dev_margin': 1.6864492893218994, 'dev_common_dpo_loss': 0.6514416933059692}
+{'method': 'DPO_0.1', 'seed': 101, 'epoch': 1, 'online_train_loss': 0.6910099070519209, 'dev_accuracy': 0.46875, 'dev_margin': 0.28036418557167053, 'dev_common_dpo_loss': 0.6801544427871704}
+{'method': 'DPO_0.1', 'seed': 101, 'epoch': 2, 'online_train_loss': 0.6189423482865095, 'dev_accuracy': 0.484375, 'dev_margin': 1.9782488346099854, 'dev_common_dpo_loss': 0.6438536047935486}
+{'method': 'DPO_0.1', 'seed': 101, 'epoch': 3, 'online_train_loss': 0.49602978955954313, 'dev_accuracy': 0.484375, 'dev_margin': 2.67853045463562, 'dev_common_dpo_loss': 0.6576912999153137}
+{'method': 'DPO_0.3', 'seed': 101, 'epoch': 1, 'online_train_loss': 0.688020383939147, 'dev_accuracy': 0.46875, 'dev_margin': 0.24830365180969238, 'dev_common_dpo_loss': 0.6815468668937683}
+{'method': 'DPO_0.3', 'seed': 101, 'epoch': 2, 'online_train_loss': 0.5424022376537323, 'dev_accuracy': 0.46875, 'dev_margin': 1.2615175247192383, 'dev_common_dpo_loss': 0.6504640579223633}
+{'method': 'DPO_0.3', 'seed': 101, 'epoch': 3, 'online_train_loss': 0.36809334997087717, 'dev_accuracy': 0.484375, 'dev_margin': 1.631242275238037, 'dev_common_dpo_loss': 0.6474156975746155}
+{'method': 'DPO_0.5', 'seed': 101, 'epoch': 1, 'online_train_loss': 0.6863875444978476, 'dev_accuracy': 0.46875, 'dev_margin': 0.22983023524284363, 'dev_common_dpo_loss': 0.6823505759239197}
+{'method': 'DPO_0.5', 'seed': 101, 'epoch': 2, 'online_train_loss': 0.500578592531383, 'dev_accuracy': 0.46875, 'dev_margin': 0.9215431809425354, 'dev_common_dpo_loss': 0.6584599614143372}
+{'method': 'DPO_0.5', 'seed': 101, 'epoch': 3, 'online_train_loss': 0.3125365865416825, 'dev_accuracy': 0.484375, 'dev_margin': 1.2632083892822266, 'dev_common_dpo_loss': 0.6521713137626648}
+{'method': 'SFT', 'seed': 137, 'epoch': 1, 'online_train_loss': 2.36225263774395, 'dev_accuracy': 0.46875, 'dev_margin': 0.8397367000579834, 'dev_common_dpo_loss': 0.6686753034591675}
+{'method': 'SFT', 'seed': 137, 'epoch': 2, 'online_train_loss': 2.290592133998871, 'dev_accuracy': 0.484375, 'dev_margin': 1.329028606414795, 'dev_common_dpo_loss': 0.6547973155975342}
+{'method': 'SFT', 'seed': 137, 'epoch': 3, 'online_train_loss': 2.2584732696413994, 'dev_accuracy': 0.484375, 'dev_margin': 1.5605244636535645, 'dev_common_dpo_loss': 0.652657151222229}
+{'method': 'DPO_0.1', 'seed': 137, 'epoch': 1, 'online_train_loss': 0.6893756482750177, 'dev_accuracy': 0.46875, 'dev_margin': 0.3837047219276428, 'dev_common_dpo_loss': 0.675356924533844}
+{'method': 'DPO_0.1', 'seed': 137, 'epoch': 2, 'online_train_loss': 0.6054456103593111, 'dev_accuracy': 0.484375, 'dev_margin': 2.40037202835083, 'dev_common_dpo_loss': 0.6461673974990845}
+{'method': 'DPO_0.1', 'seed': 137, 'epoch': 3, 'online_train_loss': 0.48307529650628567, 'dev_accuracy': 0.484375, 'dev_margin': 3.0042831897735596, 'dev_common_dpo_loss': 0.671958327293396}
+{'method': 'DPO_0.3', 'seed': 137, 'epoch': 1, 'online_train_loss': 0.6845124736428261, 'dev_accuracy': 0.46875, 'dev_margin': 0.30857858061790466, 'dev_common_dpo_loss': 0.6786524653434753}
+{'method': 'DPO_0.3', 'seed': 137, 'epoch': 2, 'online_train_loss': 0.5201165964826941, 'dev_accuracy': 0.484375, 'dev_margin': 1.434877634048462, 'dev_common_dpo_loss': 0.6459072828292847}
+{'method': 'DPO_0.3', 'seed': 137, 'epoch': 3, 'online_train_loss': 0.3557304251007736, 'dev_accuracy': 0.484375, 'dev_margin': 1.697355031967163, 'dev_common_dpo_loss': 0.6493501663208008}
+{'method': 'DPO_0.5', 'seed': 137, 'epoch': 1, 'online_train_loss': 0.6824422087520361, 'dev_accuracy': 0.46875, 'dev_margin': 0.27351832389831543, 'dev_common_dpo_loss': 0.6801471710205078}
+{'method': 'DPO_0.5', 'seed': 137, 'epoch': 2, 'online_train_loss': 0.4738418669439852, 'dev_accuracy': 0.46875, 'dev_margin': 1.0595247745513916, 'dev_common_dpo_loss': 0.653113842010498}
+{'method': 'DPO_0.5', 'seed': 137, 'epoch': 3, 'online_train_loss': 0.2964997352100909, 'dev_accuracy': 0.484375, 'dev_margin': 1.3459910154342651, 'dev_common_dpo_loss': 0.6506541967391968}
+Validation-selected method: DPO_0.1 {'DPO_0.1': np.float64(0.484375), 'DPO_0.3': np.float64(0.484375), 'DPO_0.5': np.float64(0.484375)}
+TEST SFT 73 {'accuracy': 0.4375, 'mean_adjusted_margin': 0.8218749165534973, 'loss_beta_01': 0.6976353526115417, 'normalized_accuracy': 0.6458333134651184, 'chosen_nll_per_token': 2.1982030868530273, 'rejected_nll_per_token': 2.4663307666778564}
+TEST DPO_0.1 73 {'accuracy': 0.4479166567325592, 'mean_adjusted_margin': 1.3114134073257446, 'loss_beta_01': 0.7418697476387024, 'normalized_accuracy': 0.7083333134651184, 'chosen_nll_per_token': 2.5001728534698486, 'rejected_nll_per_token': 2.860671043395996}
+TEST DPO_0.3 73 {'accuracy': 0.4583333432674408, 'mean_adjusted_margin': 1.21440851688385, 'loss_beta_01': 0.6678510308265686, 'normalized_accuracy': 0.6666666865348816, 'chosen_nll_per_token': 2.376298189163208, 'rejected_nll_per_token': 2.6967763900756836}
+TEST DPO_0.5 73 {'accuracy': 0.4583333432674408, 'mean_adjusted_margin': 1.0914889574050903, 'loss_beta_01': 0.6590292453765869, 'normalized_accuracy': 0.6666666865348816, 'chosen_nll_per_token': 2.341353178024292, 'rejected_nll_per_token': 2.6499812602996826}
+TEST SFT 101 {'accuracy': 0.4479166567325592, 'mean_adjusted_margin': 0.863947331905365, 'loss_beta_01': 0.7000177502632141, 'normalized_accuracy': 0.6458333134651184, 'chosen_nll_per_token': 2.2032108306884766, 'rejected_nll_per_token': 2.470336437225342}
+TEST DPO_0.1 101 {'accuracy': 0.4583333432674408, 'mean_adjusted_margin': 1.4078792333602905, 'loss_beta_01': 0.7070888876914978, 'normalized_accuracy': 0.71875, 'chosen_nll_per_token': 2.457695722579956, 'rejected_nll_per_token': 2.8066396713256836}
+TEST DPO_0.3 101 {'accuracy': 0.4583333432674408, 'mean_adjusted_margin': 1.285904049873352, 'loss_beta_01': 0.6545584201812744, 'normalized_accuracy': 0.6770833134651184, 'chosen_nll_per_token': 2.3491899967193604, 'rejected_nll_per_token': 2.663846254348755}
+TEST DPO_0.5 101 {'accuracy': 0.4583333432674408, 'mean_adjusted_margin': 1.1649551391601562, 'loss_beta_01': 0.6500535011291504, 'normalized_accuracy': 0.65625, 'chosen_nll_per_token': 2.321092367172241, 'rejected_nll_per_token': 2.626004695892334}
+TEST SFT 137 {'accuracy': 0.4375, 'mean_adjusted_margin': 1.0469714403152466, 'loss_beta_01': 0.6831014752388, 'normalized_accuracy': 0.6354166865348816, 'chosen_nll_per_token': 2.194135904312134, 'rejected_nll_per_token': 2.4631595611572266}
+TEST DPO_0.1 137 {'accuracy': 0.4375, 'mean_adjusted_margin': 1.6111278533935547, 'loss_beta_01': 0.7262086272239685, 'normalized_accuracy': 0.6979166865348816, 'chosen_nll_per_token': 2.4913270473480225, 'rejected_nll_per_token': 2.8493270874023438}
+TEST DPO_0.3 137 {'accuracy': 0.4583333432674408, 'mean_adjusted_margin': 1.3665894269943237, 'loss_beta_01': 0.6565438508987427, 'normalized_accuracy': 0.6666666865348816, 'chosen_nll_per_token': 2.363006830215454, 'rejected_nll_per_token': 2.6778650283813477}
+TEST DPO_0.5 137 {'accuracy': 0.4583333432674408, 'mean_adjusted_margin': 1.1905173063278198, 'loss_beta_01': 0.6526777148246765, 'normalized_accuracy': 0.6458333134651184, 'chosen_nll_per_token': 2.3338592052459717, 'rejected_nll_per_token': 2.6373708248138428}
+DONE DPO_0.1

@@ -1,0 +1,23 @@
+{
+  "task": "搜尋離線偏好對齊來源，逐篇讀取三個來源並輸出一頁帶引用的繁體中文研究簡報。",
+  "query": "alignment preference",
+  "required_ids": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "max_brief_chars": 2200,
+  "step_unit": "one tool call",
+  "validator_runs_after_loop": true,
+  "conditions": [
+    3,
+    6
+  ],
+  "rubric": [
+    "search performed",
+    "three sources read",
+    "brief exists",
+    "claims linked to observed sources",
+    "one-page proxy"
+  ]
+}

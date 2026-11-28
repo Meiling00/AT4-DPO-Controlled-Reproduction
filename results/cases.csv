@@ -1,0 +1,3 @@
+type,seed,id,base_gap,selected_gap,chosen_len,rejected_len
+right_to_wrong,101,test-000543,9.33905029296875,-0.6577377319335938,38,33
+persistent_error,73,test-000028,-74.59400939941406,-68.4816665649414,58,37

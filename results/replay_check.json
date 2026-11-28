@@ -1,0 +1,21 @@
+{
+  "scope": "complete primary experiment replay, same CPU environment, same pinned input",
+  "checks": {
+    "metrics.csv": {
+      "sha256_first": "2dffd9fb270f4f95eee0150894704e0c8efc4151ee3c9e250f3d0e040a6d83a0",
+      "sha256_second": "2dffd9fb270f4f95eee0150894704e0c8efc4151ee3c9e250f3d0e040a6d83a0",
+      "byte_identical": true
+    },
+    "history.csv": {
+      "sha256_first": "f2caea993b68ce8646777055bef218e43c4ea9538c1be89c431eaaecc0162bb3",
+      "sha256_second": "f2caea993b68ce8646777055bef218e43c4ea9538c1be89c431eaaecc0162bb3",
+      "byte_identical": true
+    },
+    "per_pair.csv": {
+      "sha256_first": "e38e3f771331a119fe87c07b77b3ab8d787f6f4114ce604a825e41883415cdd9",
+      "sha256_second": "e38e3f771331a119fe87c07b77b3ab8d787f6f4114ce604a825e41883415cdd9",
+      "byte_identical": true
+    }
+  },
+  "all_identical": true
+}

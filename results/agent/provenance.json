@@ -1,0 +1,10 @@
+{
+  "fixture": "self-built paper paraphrases; not teacher-supplied",
+  "runtime": "deterministic local rule-based policy; no model or API",
+  "network_during_runs": false,
+  "python": "3.12.14",
+  "source_sha256": "743c25345c81741751cc23ecaad4eeead0b0da9447ea3f8b2f8ee43e97a8cc68",
+  "runner_sha256": "893cc1cce939194c3c4276b4f53c21e72ee6366fbdebe7ed616478493ac4dcab",
+  "validator_sha256": "293971cc3cccbe6dbd689ca57b7982651d5bac4939d414f580a60ffba9798f26",
+  "one_run_per_condition": true
+}

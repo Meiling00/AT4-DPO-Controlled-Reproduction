@@ -1,0 +1,8 @@
+{"run": "steps-3", "step": 1, "tool": "search", "args": {"query": "alignment preference"}}
+{"run": "steps-3", "step": 2, "tool": "read", "args": {"id": "S01"}}
+{"run": "steps-3", "step": 3, "tool": "read", "args": {"id": "S02"}}
+{"run": "steps-6", "step": 1, "tool": "search", "args": {"query": "alignment preference"}}
+{"run": "steps-6", "step": 2, "tool": "read", "args": {"id": "S01"}}
+{"run": "steps-6", "step": 3, "tool": "read", "args": {"id": "S02"}}
+{"run": "steps-6", "step": 4, "tool": "read", "args": {"id": "S03"}}
+{"run": "steps-6", "step": 5, "tool": "write_brief", "args": {}}
